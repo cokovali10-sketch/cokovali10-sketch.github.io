@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Satuarb — Systems Programmer & Security Engineer</title>
+  <meta name="description" content="15-year-old systems programmer building security tools and AI agents. Portfolio of Satuarb from Kazakhstan.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#9670;</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <a href="#hero" class="nav-logo">
+      <div class="nav-logo-icon">S</div>
+      <span class="nav-logo-text">Satuarb</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#projects" class="active">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-mobile-toggle" aria-label="Toggle menu">&#9776;</button>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-badge fade-in">
+        <span class="dot"></span>
+        <span>Available for collaborations</span>
+      </div>
+
+      <pre class="hero-ascii fade-in fade-in-delay-1">
+ _____             _              __     __
+/__  /__ _ ______ (_)____  _____/ /_   / /_  ___  ______
+ / / / _ `/ __/ / / __/ / / / _  / __/ / / / _ \/ __/ _ \
+/_/ /\_,_/_/ /_/ /\__/\_,_/ \_,_/\__/ /_/ /\___/_/ \___/
+/___/              /___/               /___/
+      </pre>
+
+      <h1 class="fade-in fade-in-delay-1">Hi, I'm <span class="accent">Satuarb</span></h1>
+
+      <p class="hero-tagline fade-in fade-in-delay-2">
+        <strong>15-year-old systems programmer</strong> building security tools and AI agents.
+        Passionate about low-level systems, eBPF, and artificial intelligence.
+        From Kazakhstan, shipping code globally.
+      </p>
+
+      <div class="hero-stats fade-in fade-in-delay-2">
+        <div class="hero-stat">
+          <div class="hero-stat-number" data-count="19">0</div>
+          <div class="hero-stat-label">Projects</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-number" data-count="6">0</div>
+          <div class="hero-stat-label">Languages</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-number" data-count="7">0</div>
+          <div class="hero-stat-label">Categories</div>
+        </div>
+      </div>
+
+      <div class="hero-buttons fade-in fade-in-delay-3">
+        <a href="#projects" class="btn btn-primary">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          View Projects
+        </a>
+        <a href="https://github.com/cokovali10-sketch" target="_blank" class="btn btn-ghost">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+          GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section" id="projects">
+    <div class="section-header fade-in">
+      <div class="section-label">// projects</div>
+      <h2 class="section-title">Things I've Built</h2>
+      <p class="section-desc">19 projects across 6 languages, from eBPF security tools to AI agents and 3D engines.</p>
+    </div>
+
+    <div class="filter-bar fade-in fade-in-delay-1">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="rust">Rust</button>
+      <button class="filter-btn" data-filter="go">Go</button>
+      <button class="filter-btn" data-filter="python">Python</button>
+      <button class="filter-btn" data-filter="cpp">C++</button>
+      <button class="filter-btn" data-filter="typescript">TypeScript</button>
+      <button class="filter-btn" data-filter="web">Web</button>
+    </div>
+
+    <div class="projects-grid">
+
+      <!-- ═══ RUST ═══ -->
+      <div class="project-card fade-in" data-lang="rust" style="--card-accent: #de6a37;">
+        <div class="project-card-header">
+          <div class="project-icon">E</div>
+          <span class="project-lang-badge lang-rust">Rust</span>
+        </div>
+        <div class="project-name">CoreEDR</div>
+        <div class="project-desc">Endpoint Detection & Response / Antivirus engine built in Rust. Real-time process monitoring, threat detection, and automated response for Windows systems.</div>
+        <div class="project-footer">
+          <div class="project-stats">
+            <span class="project-stat">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              0
+            </span>
+          </div>
+          <a href="https://github.com/cokovali10-sketch/CoreEDR" target="_blank" class="project-link">
+            View on GitHub
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="project-card fade-in" data-lang="rust" style="--card-accent: #de6a37;">
+        <div class="project-card-header">
+          <div class="project-icon">S</div>
+          <span class="project-lang-badge lang-rust">Rust</span>
+        </div>
+        <div class="project-name">SpectreShield</div>
+        <div class="project-desc">eBPF-based EDR system. Kernel-level visibility into process execution, file access, and network activity using extended BPF probes.</div>
+        <div class="project-footer">
+          <div class="project-stats">
+            <span class="project-stat">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              0
+            </span>
+          </div>
+          <a href="https://github.com/cokovali10-sketch/SpectreShield" target="_blank" class="project-link">
+            View on GitHub
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="project-card fade-in" data-lang="rust" style="--card-accent: #de6a37;">
+        <div class="project-card-header">
+          <div class="project-icon">D</div>
+          <span class="project-lang-badge lang-rust">Rust</span>
+        </div>
+        <div class="project-name">FastDupFinder</div>
+        <div class="project-desc">High-performance duplicate file finder. Uses content hashing and parallel scanning to identify duplicates across large directory trees at lightning speed.</div>
+        <div class="project-footer">
+          <div class="project-stats">
+            <span class="project-stat">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              0
+            </span>
+          </div>
+          <a href="https://github.com/cokovali10-sketch/FastDupFinder" target="_blank" class="project-link">
+            View on GitHub
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="project-card fade-in" data-lang="rust" style="--card-accent: #de6a37;">
+        <div class="project-card-header">
+          <div class="project-icon">P</div>
+          <span class="project-lang-badge lang-rust">Rust</span>
+        </div>
+        <div class="project-name">ProxyLog</div>
+        <div class="project-desc">HTTP proxy with full request/response logging. Intercepts, inspects, and logs all HTTP traffic for debugging and security analysis.</div>
+        <div class="project-footer">
+          <div class="project-stats">
+            <span class="project-stat">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              0
+            </span>
+          </div>
+          <a href="https://github.com/cokovali10-sketch/ProxyLog" target="_blank" class="project-link">
+            View on GitHub
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- ═══ GO ═══ -->
+      <div class="project-card fade-in" data-lang="go" style="--card-accent: #00add8;">
+        <div class="project-card-header">
+          <div class="project-icon">N</div>
+          <span class="project-lang-badge lang-go">Go</span>
+        </div>
+        <div class="project-name">NanoContainer</div>
+        <div class="project-desc">12,300+ line container runtime in Go. Implements Linux namespaces, cgroups, and filesystem isolation — a from-scratch Docker alternative.</div>
+        <div class="project-footer">
+          <div class="project-stats">
+            <span class="project-stat">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              0
+            </span>
+          </div>
+          <a href="https://github.com/cokovali10-sketch/NanoContainer" target="_blank" class="project-link">
+            View on GitHub
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="project-card fade-in" data-lang="go" style="--card-accent: #00add8;">
+        <div class="project-card-header">
+          <div class="project-icon">V</div>
+          <span class="project-lang-badge lang-go">Go</span>
+        </div>
+        <div class="project-name">GoVault</div>
+        <div class="project-desc">Encrypted file storage system with AES-256-GCM. Provides secure file encryption, key derivation, and integrity verification.</div>
+        <div class="project-footer">
+          <div class="project-stats">
+            <span class="project-stat">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              0
+            </span>
+          </div>
+          <a href="https://github.com/cokovali10-sketch/GoVault" target="_blank" class="project-link">
+            View on GitHub
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="project-card fade-in" data-lang="go" style="--card-accent: #00add8;">
+        <div class="project-card-header">
+          <div class="project-icon">G</div>
+          <span class="project-lang-badge lang-go">Go</span>
+        </div>
+        <div class="project-name">GoPortScan</div>
+        <div class="project-desc">Fast concurrent port scanner with goroutine-powered scanning. Discovers open ports, identifies services, and outputs results in multiple formats.</div>
+        <div class="project-footer">
+          <div class="project-stats">
+            <span class="project-stat">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              0
+            </span>
+          </div>
+          <a href="https://github.com/cokovali10-sketch/GoPortScan" target="_blank" class="project-link">
+            View on GitHub
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- ═══ PYTHON ═══ -->
+      <div class="project-card fade-in" data-lang="python" style="--card-accent: #3776ab;">
+        <div class="project-card-header">
+          <div class="project-icon">H</div>
+          <span class="project-lang-badge lang-python">Python</span>
+        </div>
+        <div class="project-name">Hermes</div>
+        <div class="project-desc">AI agent suite with 100+ tools. Multi-model orchestration, agent-to-agent communication, memory, planning, code intelligence, and vision capabilities.</div>
+        <div class="project-footer">
+          <div class="project-stats">
+            <span class="project-stat">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              0
+            </span>
+          </div>
+          <a href="https://github.com/cokovali10-sketch/Hermes" target="_blank" class="project-link">
+            View on GitHub
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="project-card fade-in" data-lang="python" style="--card-accent: #3776ab;">
+        <div class="project-card-header">
+          <div class="project-icon">L</div>
+          <span class="project-lang-badge lang-python">Python</span>
+        </div>
+        <div class="project-name">LogPulse</div>
+        <div class="project-desc">Intelligent log analyzer that parses, correlates, and summarizes log files. Detects anomalies and provides actionable insights from structured and unstructured logs.</div>
+        <div class="project-footer">
+          <div class="project-stats">
+            <span class="project-stat">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              0
+            </span>
+          </div>
+          <a href="https://github.com/cokovali10-sketch/LogPulse" target="_blank" class="project-link">
+            View on GitHub
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="project-card fade-in" data-lang="python" style="--card-accent: #3776ab;">
+        <div class="project-card-header">
+          <div class="project-icon">J</div>
+          <span class="project-lang-badge lang-python">Python</span>
+        </div>
+        <div class="project-name">JobScout</div>
+        <div class="project-desc">Automated job data collector and aggregator. Scrapes job boards, normalizes listings, and provides filtering and search capabilities.</div>
+        <div class="project-footer">
+          <div class="project-stats">
+            <span class="project-stat">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              0
+            </span>
+          </div>
+          <a href="https://github.com/cokovali10-sketch/JobScout" target="_blank" class="project-link">
+            View on GitHub
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="project-card fade-in" data-lang="python" style="--card-accent: #3776ab;">
+        <div class="project-card-header">
+          <div class="project-icon">A</div>
+          <span class="project-lang-badge lang-python">Python</span>
+        </div>
+        <div class="project-name">ai-trend-tracker</div>
+        <div class="project-desc">AI news aggregator and trend tracker. Monitors sources for the latest AI developments, categorizes articles, and surfaces emerging trends.</div>
+        <div class="project-footer">
+          <div class="project-stats">
+            <span class="project-stat">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              0
+            </span>
+          </div>
+          <a href="https://github.com/cokovali10-sketch/ai-trend-tracker" target="_blank" class="project-link">
+            View on GitHub
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- ═══ C++ ═══ -->
+      <div class="project-card fade-in" data-lang="cpp" style="--card-accent: #00599c;">
+        <div class="project-card-header">
+          <div class="project-icon">R</div>
+          <span class="project-lang-badge lang-cpp">C++</span>
+        </div>
+        <div class="project-name">RetroTerm</div>
+        <div class="project-desc">Terminal-based roguelike game. Procedural dungeon generation, turn-based combat, inventory system, and ASCII rendering engine.</div>
+        <div class="project-footer">
+          <div class="project-stats">
+            <span class="project-stat">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              0
+            </span>
+          </div>
+          <a href="https://github.com/cokovali10-sketch/RetroTerm" target="_blank" class="project-link">
+            View on GitHub
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="project-card fade-in" data-lang="cpp" style="--card-accent: #00599c;">
+        <div class="project-card-header">
+          <div class="project-icon">D</div>
+          <span class="project-lang-badge lang-cpp">C++</span>
+        </div>
+        <div class="project-name">DiskScope</div>
+        <div class="project-desc">Low-level disk analyzer and sector inspector. Reads raw disk sectors, analyzes partition tables, and visualizes disk structure at the byte level.</div>
+        <div class="project-footer">
+          <div class="project-stats">
+            <span class="project-stat">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              0
+            </span>
+          </div>
+          <a href="https://github.com/cokovali10-sketch/DiskScope" target="_blank" class="project-link">
+            View on GitHub
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="project-card fade-in" data-lang="cpp" style="--card-accent: #00599c;">
+        <div class="project-card-header">
+          <div class="project-icon">3</div>
+          <span class="project-lang-badge lang-cpp">C++</span>
+        </div>
+        <div class="project-name">Forge3D</div>
+        <div class="project-desc">Custom 3D rendering engine. Implements OpenGL pipelines, shader programs, mesh loading, lighting, and camera systems from scratch.</div>
+        <div class="project-footer">
+          <div class="project-stats">
+            <span class="project-stat">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              0
+            </span>
+          </div>
+          <a href="https://github.com/cokovali10-sketch/Forge3D" target="_blank" class="project-link">
+            View on GitHub
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="project-card fade-in" data-lang="cpp" style="--card-accent: #00599c;">
+        <div class="project-card-header">
+          <div class="project-icon">F</div>
+          <span class="project-lang-badge lang-cpp">C++</span>
+        </div>
+        <div class="project-name">ForgeEngine</div>
+        <div class="project-desc">2D game engine with ECS architecture. Sprite rendering, tilemap support, physics, input handling, and a scene management system.</div>
+        <div class="project-footer">
+          <div class="project-stats">
+            <span class="project-stat">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              0
+            </span>
+          </div>
+          <a href="https://github.com/cokovali10-sketch/ForgeEngine" target="_blank" class="project-link">
+            View on GitHub
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- ═══ TYPESCRIPT ═══ -->
+      <div class="project-card fade-in" data-lang="typescript" style="--card-accent: #3178c6;">
+        <div class="project-card-header">
+          <div class="project-icon">E</div>
+          <span class="project-lang-badge lang-typescript">TypeScript</span>
+        </div>
+        <div class="project-name">ExpressPulseAPI</div>
+        <div class="project-desc">Real-time API monitoring dashboard. Health checks, latency tracking, error rate analysis, and alerting for Express.js applications.</div>
+        <div class="project-footer">
+          <div class="project-stats">
+            <span class="project-stat">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              0
+            </span>
+          </div>
+          <a href="https://github.com/cokovali10-sketch/ExpressPulseAPI" target="_blank" class="project-link">
+            View on GitHub
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="project-card fade-in" data-lang="typescript" style="--card-accent: #3178c6;">
+        <div class="project-card-header">
+          <div class="project-icon">T</div>
+          <span class="project-lang-badge lang-typescript">TypeScript</span>
+        </div>
+        <div class="project-name">TaskFlowCLI</div>
+        <div class="project-desc">Terminal-based task management system. Kanban-style boards, priority queuing, deadline tracking, and rich CLI output with colors and progress bars.</div>
+        <div class="project-footer">
+          <div class="project-stats">
+            <span class="project-stat">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              0
+            </span>
+          </div>
+          <a href="https://github.com/cokovali10-sketch/TaskFlowCLI" target="_blank" class="project-link">
+            View on GitHub
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- ═══ WEB ═══ -->
+      <div class="project-card fade-in" data-lang="web" style="--card-accent: #00ff88;">
+        <div class="project-card-header">
+          <div class="project-icon">T</div>
+          <span class="project-lang-badge lang-web">Web</span>
+        </div>
+        <div class="project-name">TestBook</div>
+        <div class="project-desc">Interactive quiz and study platform. Question banks, timed tests, score tracking, and progress analytics for exam preparation.</div>
+        <div class="project-footer">
+          <div class="project-stats">
+            <span class="project-stat">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              0
+            </span>
+          </div>
+          <a href="https://github.com/cokovali10-sketch/TestBook" target="_blank" class="project-link">
+            View on GitHub
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="project-card fade-in" data-lang="web" style="--card-accent: #00ff88;">
+        <div class="project-card-header">
+          <div class="project-icon">H</div>
+          <span class="project-lang-badge lang-web">Web</span>
+        </div>
+        <div class="project-name">Hermes Studio</div>
+        <div class="project-desc">Web dashboard for the Hermes AI agent. Chat interface, tool execution visualization, project management, and real-time agent streaming.</div>
+        <div class="project-footer">
+          <div class="project-stats">
+            <span class="project-stat">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              0
+            </span>
+          </div>
+          <a href="https://github.com/cokovali10-sketch/Hermes" target="_blank" class="project-link">
+            View on GitHub
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section" id="skills">
+    <div class="section-header fade-in">
+      <div class="section-label">// skills</div>
+      <h2 class="section-title">Tech Stack</h2>
+      <p class="section-desc">From low-level systems to high-level AI — building across the full stack.</p>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-card fade-in" style="--skill-color: #de6a37;">
+        <div class="skill-icon">🦀</div>
+        <div class="skill-name">Rust</div>
+        <div class="skill-level">Expert</div>
+        <div class="skill-bar"><div class="skill-bar-fill" data-width="90%"></div></div>
+      </div>
+
+      <div class="skill-card fade-in fade-in-delay-1" style="--skill-color: #00add8;">
+        <div class="skill-icon">🐹</div>
+        <div class="skill-name">Go</div>
+        <div class="skill-level">Advanced</div>
+        <div class="skill-bar"><div class="skill-bar-fill" data-width="85%"></div></div>
+      </div>
+
+      <div class="skill-card fade-in fade-in-delay-2" style="--skill-color: #3776ab;">
+        <div class="skill-icon">🐍</div>
+        <div class="skill-name">Python</div>
+        <div class="skill-level">Expert</div>
+        <div class="skill-bar"><div class="skill-bar-fill" data-width="92%"></div></div>
+      </div>
+
+      <div class="skill-card fade-in fade-in-delay-3" style="--skill-color: #00599c;">
+        <div class="skill-icon">⚙️</div>
+        <div class="skill-name">C++</div>
+        <div class="skill-level">Advanced</div>
+        <div class="skill-bar"><div class="skill-bar-fill" data-width="80%"></div></div>
+      </div>
+
+      <div class="skill-card fade-in" style="--skill-color: #3178c6;">
+        <div class="skill-icon">📘</div>
+        <div class="skill-name">TypeScript</div>
+        <div class="skill-level">Proficient</div>
+        <div class="skill-bar"><div class="skill-bar-fill" data-width="75%"></div></div>
+      </div>
+
+      <div class="skill-card fade-in fade-in-delay-1" style="--skill-color: #ef4444;">
+        <div class="skill-icon">🛡️</div>
+        <div class="skill-name">Security</div>
+        <div class="skill-level">Advanced</div>
+        <div class="skill-bar"><div class="skill-bar-fill" data-width="85%"></div></div>
+      </div>
+
+      <div class="skill-card fade-in fade-in-delay-2" style="--skill-color: #a78bfa;">
+        <div class="skill-icon">🤖</div>
+        <div class="skill-name">AI / ML</div>
+        <div class="skill-level">Advanced</div>
+        <div class="skill-bar"><div class="skill-bar-fill" data-width="82%"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact">
+    <div class="section-header fade-in">
+      <div class="section-label">// contact</div>
+      <h2 class="section-title">Get In Touch</h2>
+    </div>
+
+    <div class="contact-content fade-in fade-in-delay-1">
+      <p style="color: var(--fg-secondary); font-size: 0.95rem; line-height: 1.7;">
+        I'm always interested in new projects, collaborations, and learning opportunities.
+        Whether you want to discuss systems programming, security research, AI, or just say hi — feel free to reach out.
+      </p>
+
+      <div class="contact-links">
+        <a href="https://github.com/cokovali10-sketch" target="_blank" class="contact-link">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+          GitHub
+        </a>
+        <a href="mailto:cokovali10-sketch@users.noreply.github.com" class="contact-link">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          Email
+        </a>
+      </div>
+
+      <pre class="contact-ascii">
+   _____ _             _                    _
+  / ____| |           | |                  | |
+ | (___ | | __ _ _ __ | | _____ _   _  ___| | ___  _ __
+  \___ \| |/ _` | '_ \| |/ / _ \ | | |/ __| |/ _ \| '_ \
+  ____) | | (_| | | | |   <  __/ |_| | (__| | (_) | | | |
+ |_____/|_|\__,_|_| |_|_|\_\___|\__, |\___|_|\___/|_| |_|
+                                  __/ |
+                                 |___/
+      </pre>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p class="footer-text">
+      Built with <span class="accent">&#9670;</span> by Satuarb &middot; Kazakhstan &middot; 2024
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
