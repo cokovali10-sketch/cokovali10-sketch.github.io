@@ -3,13 +3,50 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>GlassForge — Satuarb | Systems Programmer & Security Engineer</title>
-  <meta name="description" content="15-year-old systems programmer building security tools and AI agents. Portfolio of Satuarb from Kazakhstan.">
+  <title>NEX — Native-compiled programming language &amp; systems engineer</title>
+  <meta name="description" content="NEX is an open-source, native-compiled programming language built from scratch in Rust with an LLVM backend. Portfolio, tooling and ecosystem by its author.">
+  <link rel="canonical" href="https://cokovali10-sketch.github.io/">
+  <meta name="author" content="NEX">
+  <meta name="theme-color" content="#0a0a0f">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="NEX">
+  <meta property="og:url" content="https://cokovali10-sketch.github.io/">
+  <meta property="og:title" content="NEX — Native-compiled programming language">
+  <meta property="og:description" content="An open-source programming language written from scratch in Rust: lexer, parser, type checker, NEX IR and an LLVM native backend.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="NEX — Native-compiled programming language">
+  <meta name="twitter:description" content="An open-source programming language written from scratch in Rust with an LLVM native backend.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareSourceCode",
+        "name": "NEX",
+        "alternateName": "Native Execution Experiment",
+        "description": "A native-compiled programming language built from scratch in Rust with an LLVM IR backend, CLI toolchain and semantic core.",
+        "programmingLanguage": ["NEX", "Rust"],
+        "runtimePlatform": "Native (LLVM)",
+        "codeRepository": "https://github.com/cokovali10-sketch/NEX",
+        "license": "https://opensource.org/licenses/MIT",
+        "author": { "@type": "Person", "name": "NEX" }
+      },
+      {
+        "@type": "WebSite",
+        "name": "NEX",
+        "url": "https://cokovali10-sketch.github.io/",
+        "author": { "@type": "Person", "name": "NEX" }
+      }
+    ]
+  }
+  </script>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#9670;</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" integrity="sha384-CI3ELBVUz9XQO+97x6nwMDPosPR5XvsxW2ua7N1Xeygeh1IxtgqtCkGfQY9WWdHu" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 
   <style>
     *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
@@ -995,6 +1032,23 @@
       box-shadow: 0 8px 30px rgba(0, 255, 136, 0.3);
     }
 
+    .form-note {
+      margin-top: 14px;
+      font-size: 12px;
+      color: var(--fg-tertiary);
+      text-align: center;
+    }
+
+    .form-note a {
+      color: var(--accent-1);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .form-note a:hover {
+      text-decoration: underline;
+    }
+
     .contact-info {
       display: flex;
       flex-direction: column;
@@ -1157,8 +1211,8 @@
   <!-- Navigation -->
   <nav class="nav" id="nav">
     <a href="#hero" class="nav-logo">
-      <div class="nav-logo-icon">S</div>
-      <span class="nav-logo-text">Satuarb</span>
+      <div class="nav-logo-icon">N</div>
+      <span class="nav-logo-text">NEX</span>
     </a>
     <ul class="nav-links" id="navLinks">
       <li><a href="#about" class="active">About</a></li>
@@ -1187,26 +1241,25 @@
 /___/              /___/               /___/
       </pre>
 
-      <h1 class="fade-in fade-in-delay-1">Hi, I'm <span class="accent">Satuarb</span></h1>
+      <h1 class="fade-in fade-in-delay-1">Hi, I'm <span class="accent">NEX</span></h1>
 
       <p class="hero-tagline fade-in fade-in-delay-2">
-        <strong>15-year-old systems programmer</strong> building security tools and AI agents.
-        Passionate about low-level systems, eBPF, and artificial intelligence.
-        From Kazakhstan, shipping code globally.
+        <strong>Author of NEX</strong> — a native-compiled programming language written from scratch in Rust.
+        Compilers, LLVM, systems programming and AI tooling.
       </p>
 
       <div class="hero-stats fade-in fade-in-delay-2">
         <div class="hero-stat">
-          <div class="hero-stat-number" data-count="38">0</div>
+          <div class="hero-stat-number" data-count="67">0</div>
           <div class="hero-stat-label">Projects</div>
         </div>
         <div class="hero-stat">
-          <div class="hero-stat-number" data-count="6">0</div>
+          <div class="hero-stat-number" data-count="10">0</div>
           <div class="hero-stat-label">Languages</div>
         </div>
         <div class="hero-stat">
-          <div class="hero-stat-number" data-count="200">0</div>
-          <div class="hero-stat-label">AI Tools</div>
+          <div class="hero-stat-number" data-count="31">0</div>
+          <div class="hero-stat-label">NEX Tests</div>
         </div>
       </div>
 
@@ -1215,7 +1268,7 @@
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
           View Projects
         </a>
-        <a href="https://github.com/cokovali10-sketch" target="_blank" class="btn btn-ghost">
+        <a href="https://github.com/cokovali10-sketch" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
           GitHub
         </a>
@@ -1233,13 +1286,15 @@
 
     <div class="about-content">
       <div class="about-bio fade-in">
-        <h3>Systems Programmer & Security Engineer</h3>
+        <h3>Language &amp; Systems Engineer</h3>
         <p>
-          I'm a <span class="highlight">15-year-old self-taught programmer</span> from Kazakhstan with a deep passion for systems programming, cybersecurity, and artificial intelligence. I build tools that operate at the lowest levels — from kernel-level EDR systems to container runtimes.
+          I'm <span class="highlight">NEX</span> — the author of an open-source programming language of the same name: lexer, parser, type checker, NEX IR and an LLVM native backend, written from scratch in Rust. NEX is a real compiler, not an interpreter and not a wrapper around another runtime.
         </p>
         <p>
-          My work spans across <span class="highlight">38 projects in 6 languages</span>, including a 12,300+ line container runtime, eBPF-based endpoint detection, encrypted vault systems, and AI agent suites with 200+ tools. I believe in building from scratch to truly understand how things work.
+          The work spans <span class="highlight">67 repositories across 10 languages</span> — compilers, container runtimes, eBPF endpoint security, encrypted vaults, Minecraft tooling and AI agents. Everything starts from first principles: if I want to understand it, I build it.
         </p>
+        <p>
+          Currently pushing NEX from a language foundation to a full toolchain: standard library, package manager, debugger, profiler and NEX Studio.
         <p>
           When I'm not writing code, I'm exploring new attack vectors, experimenting with AI model orchestration, or contributing to open-source projects that push the boundaries of what's possible.
         </p>
@@ -1317,7 +1372,7 @@
           <span class="tech-tag">Linux</span>
         </div>
         <div class="project-footer">
-          <a href="https://github.com/cokovali10-sketch/ThreatForge" target="_blank" class="project-link">
+          <a href="https://github.com/cokovali10-sketch/ThreatForge" target="_blank" rel="noopener noreferrer" class="project-link">
             View on GitHub
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
           </a>
@@ -1342,7 +1397,7 @@
           <span class="tech-tag">Docker</span>
         </div>
         <div class="project-footer">
-          <a href="https://github.com/cokovali10-sketch/Ghostly" target="_blank" class="project-link">
+          <a href="https://github.com/cokovali10-sketch/Ghostly" target="_blank" rel="noopener noreferrer" class="project-link">
             View on GitHub
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
           </a>
@@ -1367,7 +1422,7 @@
           <span class="tech-tag">React</span>
         </div>
         <div class="project-footer">
-          <a href="https://github.com/cokovali10-sketch/hermes-studio" target="_blank" class="project-link">
+          <a href="https://github.com/cokovali10-sketch/hermes-studio" target="_blank" rel="noopener noreferrer" class="project-link">
             View on GitHub
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
           </a>
@@ -1388,7 +1443,7 @@
           <span class="tech-tag">EDR</span>
         </div>
         <div class="project-footer">
-          <a href="https://github.com/cokovali10-sketch/CoreEDR" target="_blank" class="project-link">
+          <a href="https://github.com/cokovali10-sketch/CoreEDR" target="_blank" rel="noopener noreferrer" class="project-link">
             View on GitHub
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
           </a>
@@ -1409,7 +1464,7 @@
           <span class="tech-tag">Linux Kernel</span>
         </div>
         <div class="project-footer">
-          <a href="https://github.com/cokovali10-sketch/SpectreShield" target="_blank" class="project-link">
+          <a href="https://github.com/cokovali10-sketch/SpectreShield" target="_blank" rel="noopener noreferrer" class="project-link">
             View on GitHub
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
           </a>
@@ -1431,7 +1486,7 @@
           <span class="tech-tag">cgroups</span>
         </div>
         <div class="project-footer">
-          <a href="https://github.com/cokovali10-sketch/NanoContainer" target="_blank" class="project-link">
+          <a href="https://github.com/cokovali10-sketch/NanoContainer" target="_blank" rel="noopener noreferrer" class="project-link">
             View on GitHub
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
           </a>
@@ -1452,7 +1507,7 @@
           <span class="tech-tag">Docker</span>
         </div>
         <div class="project-footer">
-          <a href="https://github.com/cokovali10-sketch/AegisRuntime" target="_blank" class="project-link">
+          <a href="https://github.com/cokovali10-sketch/AegisRuntime" target="_blank" rel="noopener noreferrer" class="project-link">
             View on GitHub
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
           </a>
@@ -1473,7 +1528,7 @@
           <span class="tech-tag">Cryptography</span>
         </div>
         <div class="project-footer">
-          <a href="https://github.com/cokovali10-sketch/GoVault" target="_blank" class="project-link">
+          <a href="https://github.com/cokovali10-sketch/GoVault" target="_blank" rel="noopener noreferrer" class="project-link">
             View on GitHub
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
           </a>
@@ -1494,7 +1549,7 @@
           <span class="tech-tag">Networking</span>
         </div>
         <div class="project-footer">
-          <a href="https://github.com/cokovali10-sketch/GoPortScan" target="_blank" class="project-link">
+          <a href="https://github.com/cokovali10-sketch/GoPortScan" target="_blank" rel="noopener noreferrer" class="project-link">
             View on GitHub
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
           </a>
@@ -1515,7 +1570,7 @@
           <span class="tech-tag">Procedural Gen</span>
         </div>
         <div class="project-footer">
-          <a href="https://github.com/cokovali10-sketch/RetroTerm" target="_blank" class="project-link">
+          <a href="https://github.com/cokovali10-sketch/RetroTerm" target="_blank" rel="noopener noreferrer" class="project-link">
             View on GitHub
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
           </a>
@@ -1536,7 +1591,7 @@
           <span class="tech-tag">Forensics</span>
         </div>
         <div class="project-footer">
-          <a href="https://github.com/cokovali10-sketch/DiskScope" target="_blank" class="project-link">
+          <a href="https://github.com/cokovali10-sketch/DiskScope" target="_blank" rel="noopener noreferrer" class="project-link">
             View on GitHub
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
           </a>
@@ -1557,7 +1612,7 @@
           <span class="tech-tag">NLP</span>
         </div>
         <div class="project-footer">
-          <a href="https://github.com/cokovali10-sketch/LogPulse" target="_blank" class="project-link">
+          <a href="https://github.com/cokovali10-sketch/LogPulse" target="_blank" rel="noopener noreferrer" class="project-link">
             View on GitHub
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
           </a>
@@ -1578,7 +1633,7 @@
           <span class="tech-tag">SQLite</span>
         </div>
         <div class="project-footer">
-          <a href="https://github.com/cokovali10-sketch/JobScout" target="_blank" class="project-link">
+          <a href="https://github.com/cokovali10-sketch/JobScout" target="_blank" rel="noopener noreferrer" class="project-link">
             View on GitHub
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
           </a>
@@ -1599,7 +1654,7 @@
           <span class="tech-tag">WebSocket</span>
         </div>
         <div class="project-footer">
-          <a href="https://github.com/cokovali10-sketch/ExpressPulseAPI" target="_blank" class="project-link">
+          <a href="https://github.com/cokovali10-sketch/ExpressPulseAPI" target="_blank" rel="noopener noreferrer" class="project-link">
             View on GitHub
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
           </a>
@@ -1620,7 +1675,7 @@
           <span class="tech-tag">SHA-256</span>
         </div>
         <div class="project-footer">
-          <a href="https://github.com/cokovali10-sketch/FastDupFinder" target="_blank" class="project-link">
+          <a href="https://github.com/cokovali10-sketch/FastDupFinder" target="_blank" rel="noopener noreferrer" class="project-link">
             View on GitHub
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
           </a>
@@ -1641,7 +1696,7 @@
           <span class="tech-tag">TLS</span>
         </div>
         <div class="project-footer">
-          <a href="https://github.com/cokovali10-sketch/ProxyLog" target="_blank" class="project-link">
+          <a href="https://github.com/cokovali10-sketch/ProxyLog" target="_blank" rel="noopener noreferrer" class="project-link">
             View on GitHub
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
           </a>
@@ -1662,7 +1717,7 @@
           <span class="tech-tag">gRPC</span>
         </div>
         <div class="project-footer">
-          <a href="https://github.com/cokovali10-sketch/AgentMesh" target="_blank" class="project-link">
+          <a href="https://github.com/cokovali10-sketch/AgentMesh" target="_blank" rel="noopener noreferrer" class="project-link">
             View on GitHub
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
           </a>
@@ -1675,7 +1730,7 @@
           <div class="project-icon">S</div>
           <span class="project-badge badge-ai">AI/ML</span>
         </div>
-        <div class="project-name">AegisStorm</div>
+        <div class="project-name">EgisStorm</div>
         <div class="project-desc">AI-powered security analysis tool. Uses machine learning to detect anomalies in network traffic and system behavior patterns.</div>
         <div class="project-tech">
           <span class="tech-tag">Python</span>
@@ -1683,7 +1738,7 @@
           <span class="tech-tag">Scapy</span>
         </div>
         <div class="project-footer">
-          <a href="https://github.com/cokovali10-sketch/AegisStorm" target="_blank" class="project-link">
+          <a href="https://github.com/cokovali10-sketch/EgisStorm" target="_blank" rel="noopener noreferrer" class="project-link">
             View on GitHub
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
           </a>
@@ -1704,7 +1759,7 @@
           <span class="tech-tag">Hydra</span>
         </div>
         <div class="project-footer">
-          <a href="https://github.com/cokovali10-sketch/AegisX-" target="_blank" class="project-link">
+          <a href="https://github.com/cokovali10-sketch/AegisX-" target="_blank" rel="noopener noreferrer" class="project-link">
             View on GitHub
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
           </a>
@@ -1725,7 +1780,7 @@
           <span class="tech-tag">YAML</span>
         </div>
         <div class="project-footer">
-          <a href="https://github.com/cokovali10-sketch/Mockpulse" target="_blank" class="project-link">
+          <a href="https://github.com/cokovali10-sketch/Mockpulse" target="_blank" rel="noopener noreferrer" class="project-link">
             View on GitHub
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
           </a>
@@ -1746,7 +1801,7 @@
           <span class="tech-tag">GPT</span>
         </div>
         <div class="project-footer">
-          <a href="https://github.com/cokovali10-sketch/glassparse-ai" target="_blank" class="project-link">
+          <a href="https://github.com/cokovali10-sketch/glassparse-ai" target="_blank" rel="noopener noreferrer" class="project-link">
             View on GitHub
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
           </a>
@@ -1767,7 +1822,7 @@
           <span class="tech-tag">GLSL</span>
         </div>
         <div class="project-footer">
-          <a href="https://github.com/cokovali10-sketch/Forge3D" target="_blank" class="project-link">
+          <a href="https://github.com/cokovali10-sketch/Forge3D" target="_blank" rel="noopener noreferrer" class="project-link">
             View on GitHub
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
           </a>
@@ -1788,7 +1843,7 @@
           <span class="tech-tag">ECS</span>
         </div>
         <div class="project-footer">
-          <a href="https://github.com/cokovali10-sketch/ForgeEngine" target="_blank" class="project-link">
+          <a href="https://github.com/cokovali10-sketch/ForgeEngine" target="_blank" rel="noopener noreferrer" class="project-link">
             View on GitHub
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
           </a>
@@ -1809,7 +1864,7 @@
           <span class="tech-tag">CSS</span>
         </div>
         <div class="project-footer">
-          <a href="https://github.com/cokovali10-sketch/caffeine-glass-ui" target="_blank" class="project-link">
+          <a href="https://github.com/cokovali10-sketch/caffeine-glass-ui" target="_blank" rel="noopener noreferrer" class="project-link">
             View on GitHub
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
           </a>
@@ -1830,7 +1885,7 @@
           <span class="tech-tag">JavaScript</span>
         </div>
         <div class="project-footer">
-          <a href="https://github.com/cokovali10-sketch/webcraft" target="_blank" class="project-link">
+          <a href="https://github.com/cokovali10-sketch/webcraft" target="_blank" rel="noopener noreferrer" class="project-link">
             View on GitHub
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
           </a>
@@ -1851,7 +1906,7 @@
           <span class="tech-tag">TA-Lib</span>
         </div>
         <div class="project-footer">
-          <a href="https://github.com/cokovali10-sketch/MarketSignal" target="_blank" class="project-link">
+          <a href="https://github.com/cokovali10-sketch/MarketSignal" target="_blank" rel="noopener noreferrer" class="project-link">
             View on GitHub
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
           </a>
@@ -1872,7 +1927,7 @@
           <span class="tech-tag">SQLite</span>
         </div>
         <div class="project-footer">
-          <a href="https://github.com/cokovali10-sketch/habit-tracker" target="_blank" class="project-link">
+          <a href="https://github.com/cokovali10-sketch/habit-tracker" target="_blank" rel="noopener noreferrer" class="project-link">
             View on GitHub
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
           </a>
@@ -1893,7 +1948,7 @@
           <span class="tech-tag">RSS</span>
         </div>
         <div class="project-footer">
-          <a href="https://github.com/cokovali10-sketch/ai-trend-tracker" target="_blank" class="project-link">
+          <a href="https://github.com/cokovali10-sketch/ai-trend-tracker" target="_blank" rel="noopener noreferrer" class="project-link">
             View on GitHub
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
           </a>
@@ -1914,7 +1969,7 @@
           <span class="tech-tag">SQLite</span>
         </div>
         <div class="project-footer">
-          <a href="https://github.com/cokovali10-sketch/telegram-booking-bot" target="_blank" class="project-link">
+          <a href="https://github.com/cokovali10-sketch/telegram-booking-bot" target="_blank" rel="noopener noreferrer" class="project-link">
             View on GitHub
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
           </a>
@@ -1935,7 +1990,7 @@
           <span class="tech-tag">FFmpeg</span>
         </div>
         <div class="project-footer">
-          <a href="https://github.com/cokovali10-sketch/DiscordBotAL" target="_blank" class="project-link">
+          <a href="https://github.com/cokovali10-sketch/DiscordBotAL" target="_blank" rel="noopener noreferrer" class="project-link">
             View on GitHub
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
           </a>
@@ -1956,7 +2011,7 @@
           <span class="tech-tag">GeoIP</span>
         </div>
         <div class="project-footer">
-          <a href="https://github.com/cokovali10-sketch/WorldScanner" target="_blank" class="project-link">
+          <a href="https://github.com/cokovali10-sketch/WorldScanner" target="_blank" rel="noopener noreferrer" class="project-link">
             View on GitHub
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
           </a>
@@ -1977,28 +2032,7 @@
           <span class="tech-tag">GPT</span>
         </div>
         <div class="project-footer">
-          <a href="https://github.com/cokovali10-sketch/flashcard-mcp" target="_blank" class="project-link">
-            View on GitHub
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
-          </a>
-        </div>
-      </div>
-
-      <!-- ═══ DENTALPRO ═══ -->
-      <div class="project-card fade-in" data-category="web" data-lang="web">
-        <div class="project-card-header">
-          <div class="project-icon">D</div>
-          <span class="project-badge badge-web">Web</span>
-        </div>
-        <div class="project-name">DentalPro</div>
-        <div class="project-desc">Dental clinic management platform. Patient records, appointment scheduling, treatment planning, and invoice generation in one system.</div>
-        <div class="project-tech">
-          <span class="tech-tag">HTML</span>
-          <span class="tech-tag">CSS</span>
-          <span class="tech-tag">JavaScript</span>
-        </div>
-        <div class="project-footer">
-          <a href="https://github.com/cokovali10-sketch/DentalPro" target="_blank" class="project-link">
+          <a href="https://github.com/cokovali10-sketch/flashcard-mcp" target="_blank" rel="noopener noreferrer" class="project-link">
             View on GitHub
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
           </a>
@@ -2249,24 +2283,29 @@
     </div>
 
     <div class="contact-content">
-      <form class="contact-form fade-in" onsubmit="event.preventDefault();">
+      <form class="contact-form fade-in" action="https://formsubmit.co/cokovali10@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New message from cokovali10-sketch.github.io">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_next" value="https://cokovali10-sketch.github.io/#contact">
         <div class="form-group">
           <label for="name">Name</label>
-          <input type="text" id="name" placeholder="Your name" required>
+          <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" required>
         </div>
         <div class="form-group">
           <label for="email">Email</label>
-          <input type="email" id="email" placeholder="your@email.com" required>
+          <input type="email" id="email" name="email" placeholder="your@email.com" autocomplete="email" required>
         </div>
         <div class="form-group">
           <label for="message">Message</label>
-          <textarea id="message" placeholder="Tell me about your project or idea..." required></textarea>
+          <textarea id="message" name="message" placeholder="Tell me about your project or idea..." required></textarea>
         </div>
         <button type="submit" class="form-submit">Send Message</button>
+        <p class="form-note">Or email directly: <a href="mailto:cokovali10@gmail.com">cokovali10@gmail.com</a></p>
       </form>
 
       <div class="contact-info fade-in fade-in-delay-1">
-        <a href="https://github.com/cokovali10-sketch" target="_blank" class="contact-card">
+        <a href="https://github.com/cokovali10-sketch" target="_blank" rel="noopener noreferrer" class="contact-card">
           <div class="contact-card-icon">&#x1F4BB;</div>
           <div>
             <div class="contact-card-label">GitHub</div>
@@ -2274,29 +2313,29 @@
           </div>
         </a>
 
-        <a href="mailto:cokovali10-sketch@users.noreply.github.com" class="contact-card">
+        <a href="mailto:cokovali10@gmail.com" class="contact-card">
           <div class="contact-card-icon">&#x1F4E7;</div>
           <div>
             <div class="contact-card-label">Email</div>
-            <div class="contact-card-value">Send me a message</div>
+            <div class="contact-card-value">cokovali10@gmail.com</div>
           </div>
         </a>
 
-        <a href="#" class="contact-card">
+        <a href="https://github.com/cokovali10-sketch/NEX" target="_blank" rel="noopener noreferrer" class="contact-card">
           <div class="contact-card-icon">&#x1F4CD;</div>
           <div>
-            <div class="contact-card-label">Location</div>
-            <div class="contact-card-value">Kazakhstan</div>
+            <div class="contact-card-label">Flagship</div>
+            <div class="contact-card-value">NEX programming language</div>
           </div>
         </a>
 
-        <a href="#" class="contact-card">
+        <div class="contact-card">
           <div class="contact-card-icon">&#x1F30D;</div>
           <div>
             <div class="contact-card-label">Status</div>
             <div class="contact-card-value">Available for collaborations</div>
           </div>
-        </a>
+        </div>
 
         <pre class="hero-ascii" style="margin-top:24px;text-align:left;font-size:9px;">
    _____ _             _                    _
@@ -2315,7 +2354,7 @@
   <!-- Footer -->
   <footer class="footer">
     <p class="footer-text">
-      Built with <span class="accent">&#9670;</span> by Satuarb &middot; Kazakhstan &middot; 2025
+      Built with <span class="accent">&#9670;</span> by NEX &middot; Open source &middot; 2026
     </p>
   </footer>
 
